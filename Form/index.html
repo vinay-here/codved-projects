@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Registration Form – Middle School</h2>
+
+  <!-- Toggle -->
+  <div class="toggle">
+    <button id="singleBtn" class="active">One Player</button>
+    <button id="siblingsBtn">Siblings</button>
+  </div>
+
+  <!-- Form -->
+  <form id="form">
+    <div class="row">
+      <input type="text" id="firstName" placeholder="First Name*">
+      <input type="text" id="lastName" placeholder="Last Name*">
+    </div>
+
+    <div class="row">
+      <input type="text" id="grade" placeholder="Grade Level*">
+      <input type="text" id="school" placeholder="School Attending*">
+    </div>
+
+    <div class="row">
+      <select id="skill">
+        <option value="">Skill Level*</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+
+      <select id="size">
+        <option value="">T-shirt Size*</option>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <input type="email" id="email" placeholder="Email*">
+      <input type="password" id="password" placeholder="password">
+    </div>
+
+    <input type="text" id="phone" placeholder="Guardian Phone*">
+
+    <p id="error"></p>
+
+    <div class="footer">
+      <div>
+        <strong id="price">$360</strong>
+        <p>$20 off for siblings</p>
+      </div>
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
